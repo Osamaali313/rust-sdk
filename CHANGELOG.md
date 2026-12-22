@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.17.1](https://github.com/modelcontextprotocol/rust-sdk/compare/rmcp-v3.17.0...rmcp-v3.17.1) - 2026-12-22
+
+### Fixed
+
+- *(transport)* return 404 for sessions closed during dispatch ([#1700](https://github.com/modelcontextprotocol/rust-sdk/pull/1700))
+
 ## [3.17.0](https://github.com/modelcontextprotocol/rust-sdk/compare/rmcp-v3.16.0...rmcp-v3.17.0) - 2026-12-22
 
 ### Added
